@@ -1,0 +1,20 @@
+{
+  "name": "acm-compiler-project",
+  "version": "1.0.0",
+  "description": "A compiler project for ACM registration.",
+  "main": "src/main.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^4.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/acm-compiler-project.git"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
